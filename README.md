@@ -3,7 +3,7 @@
 This repository provides a lightweight space for community feedback and
 suggestions related to the Contamination Control Scorecard (CCS)
 framework for micro- and nanoplastics research, as described in the
-associated Perspective in Environmental Science: Nano.
+associated Perspective in Environmental Science: Nano (https://doi.org/10.1039/D5EN01205H).
 
 The official, citable CCS materials are hosted on Zenodo:
 https://doi.org/10.5281/zenodo.18032993
